@@ -31,6 +31,7 @@ I build REST APIs and web applications with TypeScript and Node.js, with a focus
 | [API Testing Pipeline](https://github.com/GabrielRenat0/Projeto-Qualidade-) | Automated API test suite running in a DevOps pipeline with a 90% coverage gate. Team project. | Python, Pytest, Jenkins, Docker, k6 |
 | [Brasileirão 2026](https://github.com/GabrielRenat0/Corinthians) | League dashboard and club history pages, with data updated daily by a scheduled workflow. | JavaScript, HTML, CSS, GitHub Actions |
 | [Colunista Com Escoliose](https://github.com/GabrielRenat0/Colunista_Com_Escoliose-) | Full-stack sports blog with JWT authentication. | React, Express, PostgreSQL |
+| [Finance Portal](https://github.com/GabrielRenat0/finance-portal) | Finance portal for managing income and expenses, structured as micro front-ends. In development. | Angular, TypeScript, RxJS, JSON Server |
 
 ## Tech stack
 
