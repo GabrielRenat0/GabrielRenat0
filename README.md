@@ -38,9 +38,9 @@ I build REST APIs and web applications with TypeScript and Node.js, with a focus
 | Area | Technologies |
 | --- | --- |
 | **Languages** | <img alt="TypeScript, JavaScript, Python, Java, C#, C++, C" src="https://skillicons.dev/icons?i=ts,js,py,java,cs,cpp,c&theme=dark" /> |
-| **Frontend and backend** | <img alt="React, HTML, CSS, Node.js, NestJS, Express" src="https://skillicons.dev/icons?i=react,html,css,nodejs,nestjs,express&theme=dark" /> |
+| **Frontend and backend** | <img alt="React, Angular, HTML, CSS, Node.js, NestJS, Express" src="https://skillicons.dev/icons?i=react,angular,html,css,nodejs,nestjs,express&theme=dark" /> |
 | **Data and messaging** | <img alt="PostgreSQL, Prisma, RabbitMQ" src="https://skillicons.dev/icons?i=postgres,prisma,rabbitmq&theme=dark" /> |
-| **Testing and DevOps** | <img alt="Jest, Docker, Jenkins, GitHub Actions, Git" src="https://skillicons.dev/icons?i=jest,docker,jenkins,githubactions,git&theme=dark" /> |
+| **Testing and DevOps** | <img alt="Jest, Vitest, Docker, Jenkins, GitHub Actions, Git, Vercel" src="https://skillicons.dev/icons?i=jest,vitest,docker,jenkins,githubactions,git,vercel&theme=dark" /> |
 
 ## GitHub stats
 
