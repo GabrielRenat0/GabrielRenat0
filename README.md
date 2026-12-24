@@ -11,6 +11,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/gabriel-renato-446bab252/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielrenatodev@gmail.com)
 
+gabrielrenatodev@gmail.com
+
 </div>
 
 ## About me
